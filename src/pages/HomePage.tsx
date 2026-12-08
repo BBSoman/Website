@@ -95,7 +95,7 @@ const BRANDS: Brand[] = [
     route: "/disruptive-technologies-solutions",
   },
   { name: "Nanoprecise", logo: "/nano.png", route: "/nano-precise-solutions" },
-  { name: "Milesight", logo: "/milesight.png", route: "/contact?brand=Milesight&intent=quote" },
+  //{ name: "Milesight", logo: "/milesight.png", route: "/contact?brand=Milesight&intent=quote" },
   {
     name: "Property Automate",
     logo: "/automate1.png",
