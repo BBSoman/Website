@@ -278,7 +278,6 @@ export const CATEGORIES: Category[] = [
         logo: 'nano.png',
         route: '/nano-precise-solutions',
       },
-      { name: 'Milesight', logo: 'milesight.png' },
     ],
   },
   {
